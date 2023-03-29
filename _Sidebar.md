@@ -1,6 +1,4 @@
 ## System
-
-***
 [Restore Point](https://github.com/3XAY/PC-Utilities/wiki/'Restore-Point'-button)
 <br>
 [Disk Clean](https://github.com/3XAY/PC-Utilities/wiki/'Disk-Clean'-button)
@@ -29,8 +27,6 @@
 
 
 ## Benchmarking
-
-***
 [FurMark](https://github.com/3XAY/PC-Utilities/wiki/'FurMark'-button)
 <br>
 [Cinebench](https://github.com/3XAY/PC-Utilities/wiki/'Cinebench'-button)
@@ -39,8 +35,6 @@
 
 
 ## Monitoring
-
-***
 [HWInfo](https://github.com/3XAY/PC-Utilities/wiki/'HWInfo'-button)
 <br>
 [Task Manager](https://github.com/3XAY/PC-Utilities/wiki/'Task-Manager'-button)
@@ -51,8 +45,6 @@
 
 
 ## Storage
-
-***
 [Disk Clean](https://github.com/3XAY/PC-Utilities/wiki/'Disk-Clean'-button)
 <br>
 [Defrag](https://github.com/3XAY/PC-Utilities/wiki/'Defrag'-button)

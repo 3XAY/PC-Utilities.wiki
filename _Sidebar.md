@@ -1,4 +1,4 @@
-### System
+## System
 
 ***
 [Restore Point](https://github.com/3XAY/PC-Utilities/wiki/'Restore-Point'-button)
@@ -28,7 +28,7 @@
 [Task Manager](https://github.com/3XAY/PC-Utilities/wiki/'Task-Manager'-button)
 
 
-### Benchmarking
+## Benchmarking
 
 ***
 [FurMark](https://github.com/3XAY/PC-Utilities/wiki/'FurMark'-button)
@@ -38,7 +38,7 @@
 [CrystalDiskMark](https://github.com/3XAY/PC-Utilities/wiki/'CrystalDiskMark'-button)
 
 
-### Monitoring
+## Monitoring
 
 ***
 [HWInfo](https://github.com/3XAY/PC-Utilities/wiki/'HWInfo'-button)
@@ -50,7 +50,7 @@
 [Memory Diagnostics](https://github.com/3XAY/PC-Utilities/wiki/'Memory-Diagnostics'-button)
 
 
-### Storage
+## Storage
 
 ***
 [Disk Clean](https://github.com/3XAY/PC-Utilities/wiki/'Disk-Clean'-button)

@@ -1,5 +1,5 @@
-This button will open up `Taskmgr.exe`, this file is located in `System32`.
+This button will open up the Task Manager and navigate to the Startup Apps section.
 
-`Taskmgr.exe` is `Task Manager`. You can use this button to go to the `Startup` tab and change the startup apps.
+This button acts like a reminder to make sure everything is good in the startup tab.
 
-This button acts like a reminder to make sure everything is good in the startup tab. This has the same function as the `Task Manager` button.
+Stopping some apps from starting up by default can help your computer boot up faster by loading less stuff, and keep it faster by not having various unused apps running in the background.

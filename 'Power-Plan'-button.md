@@ -1,5 +1,5 @@
-This button will open up `powercfg.cpl`, this file is located in `System32`.
+This button will open up `powercfg.cpl` via PowerShell, this file is located in `system32`.
 
-`powercfg.cpl` will open the control panel settings for power plans.
+`powercfg.cpl` will open the Control Panel settings for power plans.
 
 You can use this to change power plans and their respective settings.

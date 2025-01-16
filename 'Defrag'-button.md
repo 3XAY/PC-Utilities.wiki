@@ -1,4 +1,4 @@
-This button will open up `dfrgui.exe`, this file is located in `System32`.
+This button will open up `dfrgui.exe` via PowerShell, this file is located in `system32`.
 
 `dfrgui.exe` will open a menu where you can defragment or retrim your HDDs/SSDs respectively.
 

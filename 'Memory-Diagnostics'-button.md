@@ -1,4 +1,4 @@
-This button will open up `MdSched.exe`, this file is located in `System32`.
+This button will open up `MdSched.exe` via PowerShell, this file is located in `system32`.
 
 `MdSched.exe` will allow you to test the machine's memory. It will run before Windows boots and will give you its results in event viewer.
 

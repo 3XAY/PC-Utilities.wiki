@@ -1,4 +1,4 @@
-This button will open up `FurMark_GUI.exe`, this file should be in a folder named `FurMarkPortable\FurMark_win64` next to the `PC-Utilities` application.
+This button will open up `FurMark_GUI.exe` via PowerShell, this file should be in a folder named `FurMarkPortable\FurMark_win64` next to the `PC-Utilities` application.
 
 `FurMark_GUI.exe` is a GPU stress-testing / benchmarking tool. This will allow you to see if everything is functioning normally for your GPU.
 

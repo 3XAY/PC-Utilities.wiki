@@ -52,3 +52,6 @@
 [CrystalDiskInfo](https://github.com/3XAY/PC-Utilities/wiki/'CrystalDiskInfo'-button)
 <br>
 [CrystalDiskMark](https://github.com/3XAY/PC-Utilities/wiki/'CrystalDiskMark'-button)
+
+## Specs
+[Specs page](https://github.com/3XAY/PC-Utilities/wiki/Specs-page)

@@ -40,4 +40,4 @@ Format:
 * Manufacturer: [Adapter manufacturer]
 * MAC Address: [Adapter MAC Address]
 * Adapter Type: [Adapter type / standard]
-* Max speed: [Max link speed currently supported by the adapter]
+* Max speed: [Max link speed currently supported by the adapter in Gbps]

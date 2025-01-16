@@ -1,4 +1,4 @@
-This button will open up `CrystalDiskInfoPortable.exe`, this file should be located in a folder named `CrystalDiskInfoPortable` along with the application.
+This button will open up `DiskInfo64.exe`, this file should be located in a folder named `CrystalDiskInfoPortable` along with the application.
 
 `CrystalDiskInfoPortable.exe` is an application to monitor storage health.
 

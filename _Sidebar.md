@@ -55,3 +55,6 @@
 
 ## Specs
 [Specs page](https://github.com/3XAY/PC-Utilities/wiki/Specs-page)
+
+## Commands
+[Commands page](https://github.com/3XAY/PC-Utilities/wiki/Commands-page)

@@ -1,4 +1,4 @@
-This button will open up `SystemPropertiesProtection.exe` via PowerShell, this file is located in `System32`.
+This button will open up `SystemPropertiesProtection.exe` via PowerShell, this file is located in `system32`.
 
 `SystemPropertiesProtection.exe` will open a menu where you can save a backup of your most critical system settings.
 
